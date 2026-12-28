@@ -54,7 +54,7 @@ h1, h2 { font-size: clamp(2.2rem, 4vw, 3.75rem); letter-spacing: -.025em; }
 .masthead { position: relative; z-index: 1; background: var(--ink); }
 .bar { height: 76px; justify-content: space-between; }
 .brand { font-size: 1.42rem; font-weight: 900; letter-spacing: -.045em; gap: .7rem; }
-.brand img { border-radius: 12px; }
+.brand img { border-radius: 12px; padding: 2px; background: white; }
 .bar nav { display: flex; align-self: stretch; gap: clamp(1.6rem, 3vw, 3.4rem); }
 .bar nav a {
   display: grid;

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 310" fill="none">
+  <title>DFStacks game controller</title>
+  <defs>
+    <path id="surface" d="M-116-8-14-58Q0-65 14-58L116-8Q132 0 116 8L14 58Q0 65-14 58L-116 8Q-132 0-116-8Z"/>
+    <path id="edge" d="M-124 0v21q0 4 8 8l102 50q14 7 28 0l102-50q8-4 8-8V0"/>
+    <path id="shade" d="M0 61.5V82q6 1 14-3l102-50q8-4 8-8V0Z"/>
+    <path id="spark" d="M0-16C2-4 4-2 14 0 4 2 2 4 0 16-2 4-4 2-14 0-4-2-2-4 0-16Z"/>
+    <path id="pad" d="M-9-18h18v12h18V6H9v12H-9V6h-18V-6h18Z"/>
+    <linearGradient id="blue" x2=".4" y2="1">
+      <stop stop-color="#779aff"/>
+      <stop offset="1" stop-color="#3457f4"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(230 223)">
+    <use href="#surface" fill="#dce3f6"/>
+    <use href="#surface" stroke="#a2b4e9" stroke-width="1.5" stroke-dasharray="5 6" transform="scale(1.37 1.26)"/>
+  </g>
+  <g stroke="#141c39" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(230 183)">
+      <use href="#edge" fill="#ffb93e"/>
+      <use href="#shade" fill="#f18d28" stroke="none"/>
+      <use href="#surface" fill="#ffd86c"/>
+      <path d="m-103 25 36 18m-26-13v4m10 1v4m10 1v4" stroke-width="3.5"/>
+      <path d="m59 41 35-17v7L59 48Z" fill="#141c39" stroke-width="2"/>
+    </g>
+    <g transform="translate(230 135)">
+      <use href="#edge" fill="#fff"/>
+      <use href="#shade" fill="#c5d1f4" stroke="none"/>
+      <use href="#surface" fill="#f8faff"/>
+      <path d="M-103 26v4m10 1v4m10 1v4m10 1v4m10 1v4"/>
+      <path d="m68 39 23-11" stroke="#4667fc"/>
+    </g>
+    <g transform="translate(230 87)">
+      <use href="#edge" fill="#4060dc"/>
+      <use href="#shade" fill="#233fad" stroke="none"/>
+      <use href="#surface" fill="url(#blue)"/>
+      <path d="m-87-14 77-38q10-5 20 0l25 12" stroke="#adc4ff" stroke-width="3.5"/>
+      <path d="m-105 23 40 20" stroke="#83a5ff" stroke-width="3"/>
+      <path d="m44 54 10-5m9-4 10-5" stroke="#111c43" stroke-width="5.5"/>
+      <g transform="translate(-42 -3)" stroke-width="3.6">
+        <use href="#pad" y="6" fill="#141c39"/>
+        <use href="#pad" fill="#fff"/>
+      </g>
+      <g fill="#141c39" stroke-width="3.6">
+        <ellipse cx="34" cy="9" rx="13" ry="8.5"/>
+        <ellipse cx="64" cy="-6" rx="13" ry="8.5"/>
+        <ellipse cx="34" cy="4" rx="13" ry="8.5" fill="#ffb93e"/>
+        <ellipse cx="64" cy="-11" rx="13" ry="8.5" fill="#fff"/>
+      </g>
+      <path d="m-20 28 12-6m2 13 12-6" stroke-width="4"/>
+    </g>
+    <g stroke-width="2.8">
+      <use href="#spark" x="87" y="56" fill="#ffcc49"/>
+      <use href="#spark" transform="translate(385 173) scale(.9)" fill="#ffcc49"/>
+      <use href="#spark" transform="translate(66 172) scale(.6)" fill="#fff"/>
+      <path d="M362 67l10-11m-1 23 17-3m-41-19 1-12" stroke="#4868ff" stroke-width="4"/>
+      <path d="M100 207H81m8-10v19" stroke="#4868ff" stroke-width="4"/>
+      <circle cx="62" cy="110" r="5" fill="#4967ff"/>
+      <circle cx="413" cy="117" r="5" fill="#fff"/>
+    </g>
+  </g>
+</svg>
