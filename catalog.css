@@ -69,8 +69,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); margin-l
 .project {
   display: grid;
   grid-template-columns: 1.07fr 1fr;
-  border: 1px solid var(--line);
-  border-radius: 1.4rem;
+  border: 0px solid var(--line);
+  border-radius: 0rem;
   overflow: hidden;
   box-shadow: 0 8px 26px #1823440a;
 }
@@ -78,7 +78,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); margin-l
 .cover { position: relative; display: block; overflow: hidden; background: #06b3ad; }
 .scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .wordmark { position: absolute; top: 3%; width: 58%; left: 21%; }
-.details { display: grid; align-content: center; gap: 1.35rem; padding: clamp(1.5rem, 3vw, 2.7rem); }
+.details { background-color:rgb(233, 233, 233); display: grid; align-content: center; gap: 1.35rem; padding: clamp(1.5rem, 3vw, 2.7rem); }
 .identity { gap: 1rem; }
 .identity img { border-radius: 23%; border: 1px solid var(--line); }
 h3 { font-size: clamp(1.7rem, 2.4vw, 2.15rem); }
@@ -132,7 +132,7 @@ footer { border-top: 1px solid var(--line); padding-block: 1.3rem; color: var(--
   .intro img { width: min(75%, 280px); }
   h2 { font-size: 1.5rem; gap: .5rem; margin-bottom: 1rem; }
   h2 svg { width: 21px; }
-  .project { border-radius: 1rem; }
+  .project { border-radius: 0rem; }
   .details { padding: 1.35rem; gap: 1rem; }
   .details > p { font-size: 1rem; }
   .identity { gap: .65rem; flex-wrap: wrap; }
