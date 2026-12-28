@@ -1,4 +1,4 @@
-Roboto Black Italic
+Roboto Black
 Font data copyright Google 2012
 
                                  Apache License
