@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>DFStacks</title>
+  <g stroke="#141c39" stroke-width="3.5" stroke-linejoin="round">
+    <path fill="#ffb93e" d="M5 42 32 29l27 13v4L34 59q-2 1-4 0L5 46z"/>
+    <path fill="#fff" d="M5 31 32 18l27 13v4L34 48q-2 1-4 0L5 35z"/>
+    <path fill="#2442ba" d="M5 19 32 6l27 13v5L34 37q-2 1-4 0L5 24z"/>
+    <path fill="#4868ff" d="M30 5q2-1 4 0l24 12q3 2 0 4L34 33q-2 1-4 0L6 21q-3-2 0-4z"/>
+  </g>
+  <path d="M17 19h11m-5.5-4.5v9" stroke="white" stroke-linecap="round" stroke-width="3.8"/>
+  <circle cx="38" cy="21.5" r="2.7" fill="white"/>
+  <circle cx="45" cy="17" r="2.7" fill="#ffce58"/>
+</svg>
