@@ -38,6 +38,7 @@ nav a, footer a { font-weight: 500; font-size: .94em; min-height: 44px; gap: .35
 
 .intro {
   border-bottom: 1px solid var(--line);
+  background-color: white;
 }
 .intro .wrap { padding-block: 2rem; gap: 1rem; }
 .intro img { width: 32%; }
